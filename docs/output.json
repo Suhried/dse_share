@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T04:45:34Z",
-  "generated_at_bd": "06 Dec 2026, 10:45 AM",
+  "generated_at": "2026-12-06T13:26:47Z",
+  "generated_at_bd": "06 Dec 2026, 07:26 PM",
   "portfolio": {
     "stocks": [
       {
@@ -8,51 +8,51 @@
         "quantity": 14000,
         "avg_cost": 7.03,
         "grade": "Z",
-        "ltp": 4.6,
-        "close": null,
-        "current_value": 64400.0,
-        "pl": -33992.0,
-        "return_pct": -34.55
+        "ltp": 4.5,
+        "close": 4.5,
+        "current_value": 63000.0,
+        "pl": -35392.0,
+        "return_pct": -35.97
       },
       {
         "symbol": "ALLTEX",
         "quantity": 2500,
         "avg_cost": 20.09,
         "grade": "Z",
-        "ltp": 30.4,
-        "close": null,
-        "current_value": 76000.0,
-        "pl": 25781.93,
-        "return_pct": 51.34
+        "ltp": 29.8,
+        "close": 30.0,
+        "current_value": 74500.0,
+        "pl": 24281.93,
+        "return_pct": 48.35
       },
       {
         "symbol": "LEGACYFOOT",
         "quantity": 7293,
         "avg_cost": 71.17,
         "grade": "B",
-        "ltp": 66.8,
-        "close": null,
-        "current_value": 487172.4,
-        "pl": -31842.09,
-        "return_pct": -6.14
+        "ltp": 65.0,
+        "close": 65.0,
+        "current_value": 474045.0,
+        "pl": -44969.49,
+        "return_pct": -8.66
       },
       {
         "symbol": "BEXIMCO",
         "quantity": 900,
         "avg_cost": 22.59,
         "grade": "B",
-        "ltp": 24.6,
-        "close": null,
-        "current_value": 22140.0,
-        "pl": 1809.0,
-        "return_pct": 8.9
+        "ltp": 24.0,
+        "close": 24.0,
+        "current_value": 21600.0,
+        "pl": 1269.0,
+        "return_pct": 6.24
       }
     ],
     "summary": {
       "total_cost": 687955.56,
-      "total_value": 649712.4,
-      "pl": -38243.16,
-      "return_pct": -5.56
+      "total_value": 633145.0,
+      "pl": -54810.56,
+      "return_pct": -7.97
     },
     "account": {
       "deposit": 700650.0,
@@ -88,9 +88,9 @@
     },
     {
       "symbol": "HWAWELLTEX",
-      "price": 91.0,
-      "today_pct": 9.9,
-      "seven_d_pct": 59.93,
+      "price": 90.9,
+      "today_pct": 9.78,
+      "seven_d_pct": 59.75,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -107,14 +107,14 @@
         75.3,
         82.8,
         82.8,
-        91.0
+        90.9
       ]
     },
     {
-      "symbol": "MITHUNKNIT",
-      "price": 16.8,
-      "today_pct": 9.8,
-      "seven_d_pct": 31.25,
+      "symbol": "BNIPLC",
+      "price": 197.8,
+      "today_pct": 8.32,
+      "seven_d_pct": 36.23,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -125,13 +125,13 @@
         "06-Dec"
       ],
       "prices": [
-        12.8,
-        14.0,
-        14.6,
-        15.1,
-        14.8,
-        15.3,
-        16.8
+        145.2,
+        159.7,
+        174.2,
+        186.0,
+        185.1,
+        182.6,
+        197.8
       ]
     },
     {
@@ -156,30 +156,6 @@
         11.9,
         13.0,
         14.3
-      ]
-    },
-    {
-      "symbol": "KTL",
-      "price": 15.7,
-      "today_pct": 7.53,
-      "seven_d_pct": 19.85,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        13.1,
-        13.1,
-        13.3,
-        14.1,
-        14.4,
-        14.6,
-        15.7
       ]
     },
     {
@@ -255,10 +231,10 @@
       ]
     },
     {
-      "symbol": "ICB3RDNRB",
-      "price": 6.3,
-      "today_pct": 6.78,
-      "seven_d_pct": 14.55,
+      "symbol": "ASIAPACINS",
+      "price": 49.3,
+      "today_pct": 9.8,
+      "seven_d_pct": 13.59,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -269,20 +245,44 @@
         "06-Dec"
       ],
       "prices": [
-        5.5,
-        5.9,
-        5.8,
-        5.8,
-        5.8,
-        5.9,
-        6.3
+        43.4,
+        43.3,
+        44.9,
+        45.4,
+        44.8,
+        44.9,
+        49.3
+      ]
+    },
+    {
+      "symbol": "ASIATICLAB",
+      "price": 122.4,
+      "today_pct": 8.99,
+      "seven_d_pct": 13.33,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        108.0,
+        108.9,
+        109.1,
+        115.8,
+        116.1,
+        112.3,
+        122.4
       ]
     },
     {
       "symbol": "ICBAGRANI1",
-      "price": 8.7,
-      "today_pct": 8.75,
-      "seven_d_pct": 14.47,
+      "price": 8.6,
+      "today_pct": 7.5,
+      "seven_d_pct": 13.16,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -299,14 +299,14 @@
         8.1,
         7.8,
         8.0,
-        8.7
+        8.6
       ]
     },
     {
-      "symbol": "RELIANCE1",
-      "price": 13.0,
-      "today_pct": 6.56,
-      "seven_d_pct": 13.04,
+      "symbol": "PREMIERBAN",
+      "price": 7.0,
+      "today_pct": 9.37,
+      "seven_d_pct": 12.9,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -317,61 +317,13 @@
         "06-Dec"
       ],
       "prices": [
-        11.5,
-        11.8,
-        11.7,
-        11.9,
-        11.6,
-        12.2,
-        13.0
-      ]
-    },
-    {
-      "symbol": "TRUSTB1MF",
-      "price": 3.6,
-      "today_pct": 9.09,
-      "seven_d_pct": 12.5,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        3.2,
-        3.2,
-        3.3,
-        3.3,
-        3.3,
-        3.3,
-        3.6
-      ]
-    },
-    {
-      "symbol": "PRIME1ICBA",
-      "price": 6.4,
-      "today_pct": 6.67,
-      "seven_d_pct": 12.28,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        5.7,
+        6.2,
         6.1,
-        6.0,
-        6.0,
-        6.0,
-        6.0,
-        6.4
+        6.2,
+        6.1,
+        6.4,
+        6.4,
+        7.0
       ]
     },
     {
@@ -447,6 +399,54 @@
       ]
     },
     {
+      "symbol": "PRIMEINSUR",
+      "price": 46.5,
+      "today_pct": 7.89,
+      "seven_d_pct": 10.19,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        42.2,
+        42.1,
+        43.8,
+        43.9,
+        42.9,
+        43.1,
+        46.5
+      ]
+    },
+    {
+      "symbol": "JANATAINS",
+      "price": 35.2,
+      "today_pct": 10.0,
+      "seven_d_pct": 9.32,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        32.2,
+        32.0,
+        32.6,
+        32.5,
+        32.0,
+        32.0,
+        35.2
+      ]
+    },
+    {
       "symbol": "EBL1STMF",
       "price": 4.2,
       "today_pct": 7.69,
@@ -496,9 +496,9 @@
     },
     {
       "symbol": "HRTEX",
-      "price": 19.2,
-      "today_pct": 8.47,
-      "seven_d_pct": 3.23,
+      "price": 19.4,
+      "today_pct": 9.6,
+      "seven_d_pct": 4.3,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -515,14 +515,14 @@
         18.6,
         18.0,
         17.7,
-        19.2
+        19.4
       ]
     },
     {
       "symbol": "PLFSL",
       "price": 1.5,
       "today_pct": 7.14,
-      "seven_d_pct": 0.0,
+      "seven_d_pct": -6.67,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -539,256 +539,16 @@
         1.5,
         1.5,
         1.4,
-        1.5
+        1.4
       ]
     }
   ],
   "losers": [
     {
-      "symbol": "JUTESPINN",
-      "price": 176.5,
-      "today_pct": -6.22,
-      "seven_d_pct": -9.25,
-      "dates": [
-        "25-Nov",
-        "26-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        194.5,
-        194.0,
-        193.8,
-        190.0,
-        189.2,
-        188.2,
-        176.5
-      ]
-    },
-    {
-      "symbol": "ATLASBANG",
-      "price": 70.0,
-      "today_pct": -0.71,
-      "seven_d_pct": -6.79,
-      "dates": [
-        "25-Nov",
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        75.1,
-        76.0,
-        77.1,
-        75.2,
-        73.1,
-        70.5,
-        70.0
-      ]
-    },
-    {
-      "symbol": "BATBC",
-      "price": 178.0,
-      "today_pct": -0.95,
-      "seven_d_pct": -5.57,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        188.5,
-        186.3,
-        182.2,
-        181.7,
-        180.8,
-        179.7,
-        178.0
-      ]
-    },
-    {
-      "symbol": "ISLAMICFIN",
-      "price": 8.6,
-      "today_pct": -1.15,
-      "seven_d_pct": -5.49,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        9.1,
-        8.9,
-        8.9,
-        8.8,
-        8.7,
-        8.7,
-        8.6
-      ]
-    },
-    {
-      "symbol": "SUNLIFEINS",
-      "price": 43.8,
-      "today_pct": -0.9,
-      "seven_d_pct": -5.4,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        46.3,
-        46.2,
-        45.6,
-        45.9,
-        44.4,
-        44.2,
-        43.8
-      ]
-    },
-    {
-      "symbol": "HEIDELBCEM",
-      "price": 195.9,
-      "today_pct": -2.05,
-      "seven_d_pct": -4.63,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        205.4,
-        200.3,
-        199.2,
-        200.4,
-        198.3,
-        200.0,
-        195.9
-      ]
-    },
-    {
-      "symbol": "ARAMIT",
-      "price": 164.0,
-      "today_pct": -2.03,
-      "seven_d_pct": -3.24,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        169.5,
-        167.1,
-        166.3,
-        166.2,
-        167.1,
-        167.4,
-        164.0
-      ]
-    },
-    {
-      "symbol": "ORIONINFU",
-      "price": 198.5,
-      "today_pct": -0.55,
-      "seven_d_pct": -2.89,
-      "dates": [
-        "25-Nov",
-        "26-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        204.3,
-        206.9,
-        209.0,
-        206.9,
-        202.1,
-        199.6,
-        198.4
-      ]
-    },
-    {
-      "symbol": "SALVO",
-      "price": 29.1,
-      "today_pct": -1.02,
-      "seven_d_pct": -2.35,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        29.8,
-        30.6,
-        30.7,
-        30.3,
-        29.8,
-        29.4,
-        29.1
-      ]
-    },
-    {
-      "symbol": "BDFINANCE",
-      "price": 9.9,
-      "today_pct": -1.0,
-      "seven_d_pct": -1.98,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        10.1,
-        10.1,
-        9.9,
-        10.1,
-        10.1,
-        10.0,
-        9.9
-      ]
-    },
-    {
-      "symbol": "AMANFEED",
-      "price": 30.8,
-      "today_pct": -2.53,
-      "seven_d_pct": -1.28,
+      "symbol": "ACMEPL",
+      "price": 24.6,
+      "today_pct": -3.91,
+      "seven_d_pct": -11.19,
       "dates": [
         "25-Nov",
         "26-Nov",
@@ -799,20 +559,116 @@
         "06-Dec"
       ],
       "prices": [
-        31.2,
-        30.8,
-        31.8,
-        31.7,
-        31.4,
-        31.6,
-        30.8
+        27.7,
+        28.6,
+        27.7,
+        26.7,
+        27.0,
+        25.6,
+        24.6
+      ]
+    },
+    {
+      "symbol": "ANLIMAYARN",
+      "price": 31.4,
+      "today_pct": -4.56,
+      "seven_d_pct": -9.77,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        34.8,
+        35.7,
+        35.7,
+        33.2,
+        33.0,
+        32.9,
+        31.4
+      ]
+    },
+    {
+      "symbol": "FEKDIL",
+      "price": 22.3,
+      "today_pct": -5.11,
+      "seven_d_pct": -8.61,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        24.4,
+        25.0,
+        26.2,
+        25.5,
+        24.4,
+        23.5,
+        22.3
+      ]
+    },
+    {
+      "symbol": "MONNOCERA",
+      "price": 65.3,
+      "today_pct": -3.97,
+      "seven_d_pct": -7.77,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        70.8,
+        70.2,
+        69.4,
+        69.3,
+        68.5,
+        68.0,
+        65.3
+      ]
+    },
+    {
+      "symbol": "STANCERAM",
+      "price": 53.6,
+      "today_pct": -3.77,
+      "seven_d_pct": -7.59,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        58.0,
+        57.1,
+        56.7,
+        57.8,
+        56.1,
+        55.7,
+        53.6
       ]
     },
     {
       "symbol": "1STPRIMFMF",
-      "price": 44.8,
-      "today_pct": -0.67,
-      "seven_d_pct": -0.22,
+      "price": 41.6,
+      "today_pct": -7.76,
+      "seven_d_pct": -7.35,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -829,14 +685,14 @@
         44.9,
         45.1,
         45.1,
-        44.8
+        41.6
       ]
     },
     {
-      "symbol": "MATINSPINN",
-      "price": 132.7,
-      "today_pct": -1.48,
-      "seven_d_pct": -0.08,
+      "symbol": "TUNGHAI",
+      "price": 5.3,
+      "today_pct": -3.64,
+      "seven_d_pct": -7.02,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -847,13 +703,133 @@
         "06-Dec"
       ],
       "prices": [
-        132.8,
-        136.3,
-        134.2,
-        134.3,
-        136.3,
-        134.7,
-        132.7
+        5.7,
+        5.5,
+        5.6,
+        5.7,
+        5.5,
+        5.5,
+        5.3
+      ]
+    },
+    {
+      "symbol": "AMANFEED",
+      "price": 29.5,
+      "today_pct": -6.65,
+      "seven_d_pct": -5.45,
+      "dates": [
+        "25-Nov",
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        31.2,
+        30.8,
+        31.8,
+        31.7,
+        31.4,
+        31.6,
+        29.5
+      ]
+    },
+    {
+      "symbol": "DOREENPWR",
+      "price": 37.9,
+      "today_pct": -5.01,
+      "seven_d_pct": -5.01,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        39.9,
+        41.6,
+        39.6,
+        39.0,
+        40.3,
+        39.9,
+        37.9
+      ]
+    },
+    {
+      "symbol": "ZAHINTEX",
+      "price": 8.2,
+      "today_pct": -6.82,
+      "seven_d_pct": -2.38,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        8.4,
+        8.6,
+        8.3,
+        8.8,
+        8.8,
+        8.8,
+        8.2
+      ]
+    },
+    {
+      "symbol": "MHSML",
+      "price": 17.1,
+      "today_pct": -3.93,
+      "seven_d_pct": -1.72,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        17.4,
+        18.3,
+        18.0,
+        18.6,
+        18.1,
+        17.8,
+        17.1
+      ]
+    },
+    {
+      "symbol": "SONARGAON",
+      "price": 157.4,
+      "today_pct": -3.32,
+      "seven_d_pct": -1.19,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        159.3,
+        165.9,
+        174.3,
+        174.5,
+        168.8,
+        162.8,
+        157.4
       ]
     },
     {
@@ -881,58 +857,34 @@
       ]
     },
     {
-      "symbol": "LINDEBD",
-      "price": 636.0,
-      "today_pct": -1.07,
-      "seven_d_pct": 2.88,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        618.2,
-        616.5,
-        614.4,
-        613.6,
-        621.7,
-        642.9,
-        636.0
-      ]
-    },
-    {
-      "symbol": "OIMEX",
-      "price": 16.1,
-      "today_pct": -0.62,
-      "seven_d_pct": 3.21,
+      "symbol": "GENEXIL",
+      "price": 33.9,
+      "today_pct": -4.24,
+      "seven_d_pct": 0.0,
       "dates": [
         "25-Nov",
         "26-Nov",
-        "30-Nov",
+        "29-Nov",
         "01-Dec",
         "02-Dec",
         "03-Dec",
         "06-Dec"
       ],
       "prices": [
-        15.6,
-        15.9,
-        15.8,
-        16.2,
-        16.1,
-        16.2,
-        16.1
+        33.9,
+        33.1,
+        33.0,
+        33.7,
+        33.6,
+        35.4,
+        33.9
       ]
     },
     {
-      "symbol": "ZAHINTEX",
-      "price": 8.7,
-      "today_pct": -1.14,
-      "seven_d_pct": 3.57,
+      "symbol": "PRIMEFIN",
+      "price": 2.4,
+      "today_pct": -4.0,
+      "seven_d_pct": 0.0,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -943,20 +895,44 @@
         "06-Dec"
       ],
       "prices": [
-        8.4,
-        8.6,
-        8.3,
-        8.8,
-        8.8,
-        8.8,
-        8.7
+        2.4,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.4
+      ]
+    },
+    {
+      "symbol": "NURANI",
+      "price": 2.6,
+      "today_pct": -3.7,
+      "seven_d_pct": 0.0,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        2.6,
+        2.6,
+        2.6,
+        2.6,
+        2.7,
+        2.7,
+        2.6
       ]
     },
     {
       "symbol": "ACFL",
-      "price": 27.1,
-      "today_pct": -4.24,
-      "seven_d_pct": 4.63,
+      "price": 26.2,
+      "today_pct": -7.42,
+      "seven_d_pct": 1.16,
       "dates": [
         "25-Nov",
         "26-Nov",
@@ -973,38 +949,14 @@
         28.2,
         28.3,
         28.3,
-        27.1
-      ]
-    },
-    {
-      "symbol": "HAMI",
-      "price": 139.1,
-      "today_pct": -0.57,
-      "seven_d_pct": 4.9,
-      "dates": [
-        "26-Nov",
-        "29-Nov",
-        "30-Nov",
-        "01-Dec",
-        "02-Dec",
-        "03-Dec",
-        "06-Dec"
-      ],
-      "prices": [
-        132.6,
-        133.6,
-        138.4,
-        140.7,
-        141.4,
-        139.9,
-        139.1
+        26.2
       ]
     },
     {
       "symbol": "VFSTDL",
-      "price": 13.9,
-      "today_pct": -0.71,
-      "seven_d_pct": 11.2,
+      "price": 13.4,
+      "today_pct": -4.29,
+      "seven_d_pct": 7.2,
       "dates": [
         "26-Nov",
         "29-Nov",
@@ -1021,7 +973,55 @@
         14.0,
         14.7,
         14.0,
-        13.9
+        13.4
+      ]
+    },
+    {
+      "symbol": "SAIHAMCOT",
+      "price": 24.2,
+      "today_pct": -4.72,
+      "seven_d_pct": 12.04,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        21.6,
+        23.7,
+        26.0,
+        26.6,
+        25.9,
+        25.4,
+        24.2
+      ]
+    },
+    {
+      "symbol": "SQUARETEXT",
+      "price": 62.0,
+      "today_pct": -4.17,
+      "seven_d_pct": 18.32,
+      "dates": [
+        "26-Nov",
+        "29-Nov",
+        "30-Nov",
+        "01-Dec",
+        "02-Dec",
+        "03-Dec",
+        "06-Dec"
+      ],
+      "prices": [
+        52.4,
+        53.8,
+        53.3,
+        58.6,
+        64.4,
+        64.7,
+        62.0
       ]
     }
   ]
