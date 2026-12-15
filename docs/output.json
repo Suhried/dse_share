@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T01:02:48Z",
-  "generated_at_bd": "15 Dec 2026, 07:02 AM",
+  "generated_at": "2026-12-15T03:26:21Z",
+  "generated_at_bd": "15 Dec 2026, 09:26 AM",
   "portfolio": {
     "stocks": [
       {
@@ -8,52 +8,47 @@
         "quantity": 14000,
         "avg_cost": 7.03,
         "grade": "Z",
-        "ltp": 4.4,
-        "close": 4.4,
-        "current_value": 61600.0,
-        "pl": -36792.0,
-        "return_pct": -37.39
+        "ltp": null,
+        "close": null,
+        "current_value": null,
+        "pl": null,
+        "return_pct": null
       },
       {
         "symbol": "ALLTEX",
         "quantity": 2500,
         "avg_cost": 20.09,
         "grade": "Z",
-        "ltp": 31.7,
-        "close": 31.7,
-        "current_value": 79250.0,
-        "pl": 29031.93,
-        "return_pct": 57.81
+        "ltp": null,
+        "close": null,
+        "current_value": null,
+        "pl": null,
+        "return_pct": null
       },
       {
         "symbol": "LEGACYFOOT",
         "quantity": 7293,
         "avg_cost": 71.17,
         "grade": "B",
-        "ltp": 66.2,
-        "close": 66.2,
-        "current_value": 482796.6,
-        "pl": -36217.89,
-        "return_pct": -6.98
+        "ltp": null,
+        "close": null,
+        "current_value": null,
+        "pl": null,
+        "return_pct": null
       },
       {
         "symbol": "BEXIMCO",
         "quantity": 900,
         "avg_cost": 22.59,
         "grade": "B",
-        "ltp": 23.0,
-        "close": 23.0,
-        "current_value": 20700.0,
-        "pl": 369.0,
-        "return_pct": 1.81
+        "ltp": null,
+        "close": null,
+        "current_value": null,
+        "pl": null,
+        "return_pct": null
       }
     ],
-    "summary": {
-      "total_cost": 687955.56,
-      "total_value": 644346.6,
-      "pl": -43608.96,
-      "return_pct": -6.34
-    },
+    "summary": null,
     "account": {
       "deposit": 700650.0,
       "available_balance": 594.87,
