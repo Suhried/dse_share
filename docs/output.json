@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T14:45:47Z",
-  "generated_at_bd": "29 Dec 2026, 08:45 PM",
+  "generated_at": "2026-12-29T15:42:27Z",
+  "generated_at_bd": "29 Dec 2026, 09:42 PM",
   "portfolio": {
     "stocks": [
       {
@@ -8,51 +8,51 @@
         "quantity": 14000,
         "avg_cost": 7.03,
         "grade": "Z",
-        "ltp": 5.1,
-        "close": 5.1,
-        "current_value": 71400.0,
-        "pl": -26992.0,
-        "return_pct": -27.43
+        "ltp": 4.0,
+        "close": 4.0,
+        "current_value": 56000.0,
+        "pl": -42392.0,
+        "return_pct": -43.08
       },
       {
         "symbol": "ALLTEX",
         "quantity": 2500,
         "avg_cost": 20.09,
         "grade": "Z",
-        "ltp": 13.0,
-        "close": 13.1,
-        "current_value": 32500.0,
-        "pl": -17718.07,
-        "return_pct": -35.28
+        "ltp": 41.8,
+        "close": 41.8,
+        "current_value": 104500.0,
+        "pl": 54281.93,
+        "return_pct": 108.09
       },
       {
         "symbol": "LEGACYFOOT",
         "quantity": 7293,
         "avg_cost": 71.17,
         "grade": "B",
-        "ltp": 52.0,
-        "close": 52.3,
-        "current_value": 379236.0,
-        "pl": -139778.49,
-        "return_pct": -26.93
+        "ltp": 65.4,
+        "close": 65.4,
+        "current_value": 476962.2,
+        "pl": -42052.29,
+        "return_pct": -8.1
       },
       {
         "symbol": "BEXIMCO",
         "quantity": 900,
         "avg_cost": 22.59,
         "grade": "B",
-        "ltp": 110.1,
-        "close": 110.1,
-        "current_value": 99090.0,
-        "pl": 78759.0,
-        "return_pct": 387.38
+        "ltp": 22.2,
+        "close": 22.2,
+        "current_value": 19980.0,
+        "pl": -351.0,
+        "return_pct": -1.73
       }
     ],
     "summary": {
       "total_cost": 687955.56,
-      "total_value": 582226.0,
-      "pl": -105729.56,
-      "return_pct": -15.37
+      "total_value": 657442.2,
+      "pl": -30513.36,
+      "return_pct": -4.44
     },
     "account": {
       "deposit": 700650.0,
